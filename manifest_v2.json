@@ -1,0 +1,73 @@
+{
+  "item": {
+    "id": "com.couriergrid.rider",
+    "restype": "quick_app",
+    "name": "极速外卖员",
+    "description": "抢一单，赶在倒计时结束前送达！左右滑动穿梭三条车道，躲开来车和路障，拾取加速与护盾。18 种随机订单事件，让每趟配送都有变化。赚取金币，解锁头盔、车身、尾迹和道具",
+    "preview": [
+      "media/10044.png",
+      "media/10048.png",
+      "media/10045.png",
+      "media/10046.png",
+      "media/10047.png"
+    ],
+    "icon": "media/10033.png",
+    "cover": "media/10034.png",
+    "author": [
+      {
+        "name": "guoxinyang",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "QQ交流群",
+      "url": "https://qun.qq.com/universal-share/share?ac=1&authKey=RgoDakPv1ksPUapIRs5mQ5I6xRbh0mesB3zXecZSRBXIW1zlCAjGQ3vgy9LG2B4Ki&busi_data=eyJncm91cENvZGUiOiIxMTIxNDU0ODQ5IiwidG9rZW4iOiIvdjVzb244dHY2ckZFOFhPelRGVlJYR2NUZ2c2dWVpTWRIK0xPckpqaGkxemdNWENGeXlQK3Y0VThPTFNVTnJYIiwidWluIjoiMjk0MzcwMTU4OSJ9&data=ngnEf9WIJQmRNFthjMTd9IbmjPWBiD_ia79OemcC3MkK-4Ephz04cn9ph2aW-3kUDs4-TSeWakC7NWD2De4qhQ&svctype=4&tempid=h5_group_info",
+      "icon": "chat-circle"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "2.0.1",
+      "file_name": "downloads/CourierGrid-RedmiWatch6-2.0.1.rpk",
+      "versionCode": 3
+    },
+    "xmrw5xring": {
+      "version": "2.0.1",
+      "file_name": "downloads/CourierGrid-RedmiWatch6-2.0.1.rpk",
+      "versionCode": 3
+    },
+    "xmrw6": {
+      "version": "2.0.1",
+      "file_name": "downloads/CourierGrid-RedmiWatch6-2.0.1.rpk",
+      "versionCode": 3
+    },
+    "xmb10p": {
+      "version": "2.0.1",
+      "file_name": "downloads/CourierGrid-Band10Pro-2.0.1.rpk",
+      "versionCode": 3
+    },
+    "xmb9p": {
+      "version": "2.0.1",
+      "file_name": "downloads/CourierGrid-Band10Pro-2.0.1.rpk",
+      "versionCode": 3
+    },
+    "xmws4xring": {
+      "version": "2.0.0",
+      "file_name": "downloads/CourierGrid-WatchS5-46mm-2.0.0.rpk",
+      "versionCode": 2
+    },
+    "xmws4": {
+      "version": "2.0.0",
+      "file_name": "downloads/CourierGrid-WatchS5-46mm-2.0.0.rpk",
+      "versionCode": 2
+    },
+    "xmws5": {
+      "version": "2.0.0",
+      "file_name": "downloads/CourierGrid-WatchS5-46mm-2.0.0.rpk",
+      "versionCode": 2
+    }
+  },
+  "ext": {}
+}
