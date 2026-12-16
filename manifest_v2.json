@@ -28,20 +28,20 @@
     }
   ],
   "downloads": {
-    "xmrw5": {
-      "version": "2.0.1",
-      "file_name": "downloads/CourierGrid-RedmiWatch6-2.0.1.rpk",
-      "versionCode": 3
-    },
     "xmrw5xring": {
-      "version": "2.0.1",
-      "file_name": "downloads/CourierGrid-RedmiWatch6-2.0.1.rpk",
-      "versionCode": 3
+      "version": "2.0.3",
+      "file_name": "downloads/RedmiWatch6-com.couriergrid.rider-2.0.3.rpk",
+      "versionCode": 5
+    },
+    "xmrw5": {
+      "version": "2.0.3",
+      "file_name": "downloads/RedmiWatch6-com.couriergrid.rider-2.0.3.rpk",
+      "versionCode": 5
     },
     "xmrw6": {
-      "version": "2.0.1",
-      "file_name": "downloads/CourierGrid-RedmiWatch6-2.0.1.rpk",
-      "versionCode": 3
+      "version": "2.0.3",
+      "file_name": "downloads/RedmiWatch6-com.couriergrid.rider-2.0.3.rpk",
+      "versionCode": 5
     },
     "xmb10p": {
       "version": "2.0.3",
@@ -53,20 +53,15 @@
       "file_name": "downloads/Band10Pro-com.couriergrid.rider-2.0.3.rpk",
       "versionCode": 5
     },
-    "xmws4xring": {
-      "version": "2.0.0",
-      "file_name": "downloads/CourierGrid-WatchS5-46mm-2.0.0.rpk",
-      "versionCode": 2
+    "xmws5": {
+      "version": "2.0.3",
+      "file_name": "downloads/WatchS5-46mm-com.couriergrid.rider-2.0.3.rpk",
+      "versionCode": 5
     },
     "xmws4": {
-      "version": "2.0.0",
-      "file_name": "downloads/CourierGrid-WatchS5-46mm-2.0.0.rpk",
-      "versionCode": 2
-    },
-    "xmws5": {
-      "version": "2.0.0",
-      "file_name": "downloads/CourierGrid-WatchS5-46mm-2.0.0.rpk",
-      "versionCode": 2
+      "version": "2.0.3",
+      "file_name": "downloads/WatchS5-46mm-com.couriergrid.rider-2.0.3.rpk",
+      "versionCode": 5
     }
   },
   "ext": {
